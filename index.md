@@ -19,7 +19,7 @@ Office: Room 206, 2/F, Science Centre North Block, Shatin, The Chinese Universit
 Multiple PhD and postdoc positions are availble. Candidates with background on topological photonics/acoustics, non-Hermitian physics and machine learning are welcome to apply.
 
 ### Links
-[<img src="https://github.com/user-attachments/assets/8c010d10-9c2a-4b45-8fff-38440613f48c" width="80">](https://newww.phy.cuhk.edu.hk/teaching_staff/xue-haoran)
+[<img src="https://github.com/user-attachments/assets/8c010d10-9c2a-4b45-8fff-38440613f48c" width="80">](https://app.phy.cuhk.edu.hk/teaching-staff/xue-haoran/)
 &emsp;
 [<img src="https://github.com/user-attachments/assets/09fc65c0-d8ad-4fbb-bbf0-d4a362f237b9" width="150">](https://scholar.google.com/citations?user=NyAyLpIAAAAJ&hl=en)
 &emsp;
