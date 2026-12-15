@@ -7,6 +7,8 @@ title: Publication list
 
 #### 2026
 
+73\. Jiangzhi Chen,  Hui Zhang\*,  Yang Long\*,  Haoran Xue\*, and Jie Ren\*. On-chip photonic computing: from classical to quantum artificial intelligence. [*Intell. Opto-Electron.* 2, 260010 (2026)](https://doi.org/10.67704/ioe.2026.260010).
+
 72\. Sijie Yue<sup>#</sup>, Wentao Xie<sup>#</sup>, Kai Shao<sup>#</sup>, Hong-yu Zou, Bingbing Wang, Hong-xiang Sun\*, Y. X. Zhao, Wei Chen\*, and Haoran Xue\*. Universal valley filtering via uniform dissipation and velocity contrast. [*Phys. Rev. Lett.* 137, 076302 (2026)](https://doi.org/10.1103/tppy-pdds).
 
 71\. Junyao Wu<sup>#</sup>, Rui-Chang Shen<sup>#</sup>, Li Zhang, Fujia Chen, Bingbing Wang, Hongsheng Chen, Yihao Yang\*, and Haoran Xue\*. Observation of localization reversal and harmonic generation in nonlinear non-Hermitian skin effect. [*Nat. Commun.* 17, 8028 (2026)](https://doi.org/10.1038/s41467-026-74610-y).
